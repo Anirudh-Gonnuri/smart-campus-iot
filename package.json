@@ -1,0 +1,14 @@
+{
+  "name": "christ-smart-campus",
+  "private": true,
+  "type": "module",
+  "profile": "campus",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node start.mjs",
+    "server": "node platform/server.mjs",
+    "fleet": "node platform/fleet.mjs",
+    "generate": "node tools/generate.mjs",
+    "test": "node tools/test_edge.mjs && node tools/test_platform.mjs"
+  }
+}

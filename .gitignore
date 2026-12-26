@@ -1,0 +1,5 @@
+node_modules/
+platform/data/
+firmware/build/
+firmware/.pio/
+firmware/src/secrets.h
