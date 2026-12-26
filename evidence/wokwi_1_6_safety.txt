@@ -1,0 +1,32 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+[BOOT] SAFETY-L1-ESP32-01 module safety ready
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/status {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:00Z","metric":"device_online","value":true,"unit":"bool","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:00Z","metric":"smoke_detected","value":false,"unit":"bool","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:00Z","metric":"gas_ppm","value":120.15,"unit":"ppm","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:00Z","metric":"temperature","value":28.50,"unit":"C","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:00Z","metric":"alarm_active","value":false,"unit":"bool","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:01Z","metric":"smoke_detected","value":false,"unit":"bool","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:01Z","metric":"gas_ppm","value":120.15,"unit":"ppm","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:01Z","metric":"temperature","value":28.50,"unit":"C","status":"normal"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:01Z","metric":"alarm_active","value":false,"unit":"bool","status":"normal"}
+[CMD] set gas 700 -> ok
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/alerts {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"1970-01-01T00:00:02Z","metric":"safety_alarm","value":true,"unit":"bool","status":"critical","message":"Demo gas, heat or button event: local alarm sounding"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:04:41Z","metric":"smoke_detected","value":true,"unit":"bool","status":"critical"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/tele[  3457][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"
+metry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:04:41Z","metric":"gas_ppm","value":700.00,"unit":"ppm","status":"critical"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:04:41Z","metric":"alarm_active","value":true,"unit":"bool","status":"critical"}
+[CMD] fault gas -> ok
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/alerts {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:04:41Z","metric":"sensor_fault","value":true,"unit":"bool","status":"warning","message":"Sensor reading invalid; module is in its safe state"}
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:04:41Z","metric":"smoke_detected","value":false,"unit":"bool","status":"normal"}
+[CMD] auto all -> ok
+[PUB] christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/alerts {"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:04:41Z","metric":"sensor_fault","value":false

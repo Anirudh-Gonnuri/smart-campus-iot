@@ -1,0 +1,13 @@
+Messages printed by the module code running in the virtual fleet (simulated sensors).
+
+Normal telemetry
+christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/telemetry
+{"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:05:19Z","metric":"gas_ppm","value":60.71,"unit":"ppm","status":"normal"}
+
+Alert
+christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/alerts
+{"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:05:21Z","metric":"safety_alarm","value":true,"unit":"bool","status":"critical","message":"Demo gas, heat or button event: local alarm sounding"}
+
+Heartbeat
+christ-smart-campus/v1/safety/block-l/SAFETY-L1-ESP32-01/status
+{"schema_version":"1.0","campus_id":"CHRIST-DEMO","module":"safety","building_id":"BLOCK-L","zone_id":"LAB-L1","device_id":"SAFETY-L1-ESP32-01","timestamp":"2026-12-26T16:05:19Z","metric":"device_online","value":true,"unit":"bool","status":"normal"}

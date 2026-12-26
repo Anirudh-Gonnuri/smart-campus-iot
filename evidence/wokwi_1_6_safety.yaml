@@ -1,0 +1,12 @@
+name: Smoke test
+version: 1
+steps:
+  - wait-serial: '[BOOT]'
+  - wait-serial: '/telemetry'
+  - delay: 2000ms
+  - write-serial: "set gas 700\n"
+  - wait-serial: '"metric":"safety_alarm","value":true'
+  - write-serial: "fault gas\n"
+  - wait-serial: '"metric":"sensor_fault","value":true'
+  - write-serial: "auto all\n"
+  - wait-serial: '"metric":"sensor_fault","value":false'
