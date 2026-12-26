@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "author": "CHRIST Smart Campus",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-hc-sr04",
+   "id": "slot1",
+   "top": -120,
+   "left": -330,
+   "attrs": {
+    "distance": "23"
+   }
+  },
+  {
+   "type": "wokwi-hc-sr04",
+   "id": "slot2",
+   "top": -10,
+   "left": -330,
+   "attrs": {
+    "distance": "25"
+   }
+  },
+  {
+   "type": "wokwi-hc-sr04",
+   "id": "slot3",
+   "top": 100,
+   "left": -330,
+   "attrs": {
+    "distance": "38"
+   }
+  },
+  {
+   "type": "wokwi-slide-switch",
+   "id": "car",
+   "top": 210,
+   "left": -330,
+   "attrs": {
+    "value": ""
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "red1",
+   "top": -120,
+   "left": 330,
+   "attrs": {
+    "color": "red",
+    "label": "Slot 1 taken"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_red1",
+   "top": -100,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "red2",
+   "top": -50,
+   "left": 330,
+   "attrs": {
+    "color": "red",
+    "label": "Slot 2 taken"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_red2",
+   "top": -30,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "red3",
+   "top": 20,
+   "left": 330,
+   "attrs": {
+    "color": "red",
+    "label": "Slot 3 taken"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_red3",
+   "top": 40,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "green1",
+   "top": 90,
+   "left": 330,
+   "attrs": {
+    "color": "green",
+    "label": "Slot 1 free"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_green1",
+   "top": 110,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "green2",
+   "top": 160,
+   "left": 330,
+   "attrs": {
+    "color": "green",
+    "label": "Slot 2 free"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_green2",
+   "top": 180,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "green3",
+   "top": 230,
+   "left": 330,
+   "attrs": {
+    "color": "green",
+    "label": "Slot 3 free"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_green3",
+   "top": 250,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "gate",
+   "top": 300,
+   "left": 330,
+   "attrs": {}
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "slot1:VCC",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "slot1:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "slot1:TRIG",
+   "esp:D4",
+   "green",
+   []
+  ],
+  [
+   "slot1:ECHO",
+   "esp:D5",
+   "blue",
+   []
+  ],
+  [
+   "slot2:VCC",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "slot2:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "slot2:TRIG",
+   "esp:D13",
+   "orange",
+   []
+  ],
+  [
+   "slot2:ECHO",
+   "esp:D14",
+   "violet",
+   []
+  ],
+  [
+   "slot3:VCC",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "slot3:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "slot3:TRIG",
+   "esp:RX2",
+   "gold",
+   []
+  ],
+  [
+   "slot3:ECHO",
+   "esp:TX2",
+   "cyan",
+   []
+  ],
+  [
+   "car:1",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "car:3",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "car:2",
+   "esp:D18",
+   "magenta",
+   []
+  ],
+  [
+   "r_red1:1",
+   "esp:D19",
+   "limegreen",
+   []
+  ],
+  [
+   "r_red1:2",
+   "red1:A",
+   "green",
+   []
+  ],
+  [
+   "red1:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_red2:1",
+   "esp:D23",
+   "brown",
+   []
+  ],
+  [
+   "r_red2:2",
+   "red2:A",
+   "green",
+   []
+  ],
+  [
+   "red2:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_red3:1",
+   "esp:D25",
+   "gray",
+   []
+  ],
+  [
+   "r_red3:2",
+   "red3:A",
+   "green",
+   []
+  ],
+  [
+   "red3:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_green1:1",
+   "esp:D26",
+   "green",
+   []
+  ],
+  [
+   "r_green1:2",
+   "green1:A",
+   "green",
+   []
+  ],
+  [
+   "green1:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_green2:1",
+   "esp:D27",
+   "blue",
+   []
+  ],
+  [
+   "r_green2:2",
+   "green2:A",
+   "green",
+   []
+  ],
+  [
+   "green2:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_green3:1",
+   "esp:D15",
+   "orange",
+   []
+  ],
+  [
+   "r_green3:2",
+   "green3:A",
+   "green",
+   []
+  ],
+  [
+   "green3:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "gate:V+",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "gate:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "gate:PWM",
+   "esp:D33",
+   "violet",
+   []
+  ]
+ ]
+}

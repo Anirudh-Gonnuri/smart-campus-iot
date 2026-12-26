@@ -1,0 +1,190 @@
+{
+ "version": 1,
+ "author": "CHRIST Smart Campus",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "flow",
+   "top": -120,
+   "left": -330,
+   "attrs": {
+    "value": "153",
+    "label": "Flow (pot)"
+   }
+  },
+  {
+   "type": "wokwi-hc-sr04",
+   "id": "level",
+   "top": -10,
+   "left": -330,
+   "attrs": {
+    "distance": "11"
+   }
+  },
+  {
+   "type": "wokwi-slide-switch",
+   "id": "outlet",
+   "top": 100,
+   "left": -330,
+   "attrs": {
+    "value": "1"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "pump",
+   "top": -120,
+   "left": 330,
+   "attrs": {
+    "color": "blue",
+    "label": "Refill pump"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_pump",
+   "top": -100,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "warn",
+   "top": -50,
+   "left": 330,
+   "attrs": {
+    "color": "red",
+    "label": "Low level / leak"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_warn",
+   "top": -30,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "flow:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "flow:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "flow:SIG",
+   "esp:D34",
+   "green",
+   []
+  ],
+  [
+   "level:VCC",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "level:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "level:TRIG",
+   "esp:D4",
+   "blue",
+   []
+  ],
+  [
+   "level:ECHO",
+   "esp:D5",
+   "orange",
+   []
+  ],
+  [
+   "outlet:1",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "outlet:3",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "outlet:2",
+   "esp:D13",
+   "violet",
+   []
+  ],
+  [
+   "r_pump:1",
+   "esp:D14",
+   "gold",
+   []
+  ],
+  [
+   "r_pump:2",
+   "pump:A",
+   "green",
+   []
+  ],
+  [
+   "pump:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_warn:1",
+   "esp:RX2",
+   "cyan",
+   []
+  ],
+  [
+   "r_warn:2",
+   "warn:A",
+   "green",
+   []
+  ],
+  [
+   "warn:C",
+   "esp:GND.1",
+   "black",
+   []
+  ]
+ ]
+}

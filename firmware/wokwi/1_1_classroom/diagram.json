@@ -1,0 +1,210 @@
+{
+ "version": 1,
+ "author": "CHRIST Smart Campus",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-photoresistor-sensor",
+   "id": "lux",
+   "top": -120,
+   "left": -330,
+   "attrs": {
+    "lux": "500"
+   }
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "co2",
+   "top": -40,
+   "left": -330,
+   "attrs": {
+    "value": "208",
+    "label": "CO2 (potentiometer)"
+   }
+  },
+  {
+   "type": "wokwi-pir-motion-sensor",
+   "id": "motion",
+   "top": 70,
+   "left": -330,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-dht22",
+   "id": "dht",
+   "top": 180,
+   "left": -330,
+   "attrs": {
+    "temperature": "28.5",
+    "humidity": "50"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "light",
+   "top": -120,
+   "left": 330,
+   "attrs": {
+    "color": "yellow",
+    "label": "Light"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_light",
+   "top": -100,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "fan",
+   "top": -50,
+   "left": 330,
+   "attrs": {
+    "color": "blue",
+    "label": "Fan"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_fan",
+   "top": -30,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "lux:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "lux:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "lux:AO",
+   "esp:D34",
+   "green",
+   []
+  ],
+  [
+   "co2:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "co2:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "co2:SIG",
+   "esp:D35",
+   "blue",
+   []
+  ],
+  [
+   "motion:VCC",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "motion:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "motion:OUT",
+   "esp:D4",
+   "orange",
+   []
+  ],
+  [
+   "dht:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "dht:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "dht:SDA",
+   "esp:D5",
+   "violet",
+   []
+  ],
+  [
+   "r_light:1",
+   "esp:D13",
+   "gold",
+   []
+  ],
+  [
+   "r_light:2",
+   "light:A",
+   "green",
+   []
+  ],
+  [
+   "light:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_fan:1",
+   "esp:D14",
+   "cyan",
+   []
+  ],
+  [
+   "r_fan:2",
+   "fan:A",
+   "green",
+   []
+  ],
+  [
+   "fan:C",
+   "esp:GND.1",
+   "black",
+   []
+  ]
+ ]
+}

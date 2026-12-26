@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "author": "CHRIST Smart Campus",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "gas",
+   "top": -120,
+   "left": -330,
+   "attrs": {
+    "value": "123",
+    "label": "Gas (pot)"
+   }
+  },
+  {
+   "type": "wokwi-dht22",
+   "id": "dht",
+   "top": -10,
+   "left": -330,
+   "attrs": {
+    "temperature": "28.5",
+    "humidity": "50"
+   }
+  },
+  {
+   "type": "wokwi-slide-switch",
+   "id": "panic",
+   "top": 120,
+   "left": -330,
+   "attrs": {
+    "value": ""
+   }
+  },
+  {
+   "type": "wokwi-slide-switch",
+   "id": "reset",
+   "top": 190,
+   "left": -330,
+   "attrs": {
+    "value": ""
+   }
+  },
+  {
+   "type": "wokwi-buzzer",
+   "id": "buzzer",
+   "top": -120,
+   "left": 330,
+   "attrs": {
+    "volume": "0.1"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "strobe",
+   "top": -10,
+   "left": 330,
+   "attrs": {
+    "color": "green",
+    "label": "Strobe"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_strobe",
+   "top": 10,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "gas:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "gas:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "gas:SIG",
+   "esp:D34",
+   "green",
+   []
+  ],
+  [
+   "dht:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "dht:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "dht:SDA",
+   "esp:D4",
+   "blue",
+   []
+  ],
+  [
+   "panic:1",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "panic:3",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "panic:2",
+   "esp:D5",
+   "orange",
+   []
+  ],
+  [
+   "reset:1",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "reset:3",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "reset:2",
+   "esp:D13",
+   "violet",
+   []
+  ],
+  [
+   "buzzer:2",
+   "esp:D14",
+   "gold",
+   []
+  ],
+  [
+   "buzzer:1",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_strobe:1",
+   "esp:RX2",
+   "cyan",
+   []
+  ],
+  [
+   "r_strobe:2",
+   "strobe:A",
+   "green",
+   []
+  ],
+  [
+   "strobe:C",
+   "esp:GND.1",
+   "black",
+   []
+  ]
+ ]
+}

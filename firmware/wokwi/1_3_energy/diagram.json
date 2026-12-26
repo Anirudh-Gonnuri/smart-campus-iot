@@ -1,0 +1,158 @@
+{
+ "version": 1,
+ "author": "CHRIST Smart Campus",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "volts",
+   "top": -120,
+   "left": -330,
+   "attrs": {
+    "value": "822",
+    "label": "Bench voltage (pot)"
+   }
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "amps",
+   "top": -10,
+   "left": -330,
+   "attrs": {
+    "value": "324",
+    "label": "Bench current (pot)"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "load",
+   "top": -120,
+   "left": 330,
+   "attrs": {
+    "color": "green",
+    "label": "Load relay"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_load",
+   "top": -100,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "type": "wokwi-led",
+   "id": "warn",
+   "top": -50,
+   "left": 330,
+   "attrs": {
+    "color": "red",
+    "label": "Overload"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_warn",
+   "top": -30,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "volts:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "volts:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "volts:SIG",
+   "esp:D34",
+   "green",
+   []
+  ],
+  [
+   "amps:VCC",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "amps:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "amps:SIG",
+   "esp:D35",
+   "blue",
+   []
+  ],
+  [
+   "r_load:1",
+   "esp:D4",
+   "orange",
+   []
+  ],
+  [
+   "r_load:2",
+   "load:A",
+   "green",
+   []
+  ],
+  [
+   "load:C",
+   "esp:GND.1",
+   "black",
+   []
+  ],
+  [
+   "r_warn:1",
+   "esp:D5",
+   "violet",
+   []
+  ],
+  [
+   "r_warn:2",
+   "warn:A",
+   "green",
+   []
+  ],
+  [
+   "warn:C",
+   "esp:GND.1",
+   "black",
+   []
+  ]
+ ]
+}

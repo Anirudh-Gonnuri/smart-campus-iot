@@ -1,0 +1,150 @@
+{
+ "version": 1,
+ "author": "CHRIST Smart Campus",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-hc-sr04",
+   "id": "fill",
+   "top": -120,
+   "left": -330,
+   "attrs": {
+    "distance": "15"
+   }
+  },
+  {
+   "type": "wokwi-slide-switch",
+   "id": "hand",
+   "top": -10,
+   "left": -330,
+   "attrs": {
+    "value": ""
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "lid",
+   "top": -120,
+   "left": 330,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-led",
+   "id": "full",
+   "top": 10,
+   "left": 330,
+   "attrs": {
+    "color": "red",
+    "label": "Collect"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r_full",
+   "top": 30,
+   "left": 250,
+   "attrs": {
+    "value": "220"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "fill:VCC",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "fill:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "fill:TRIG",
+   "esp:D4",
+   "green",
+   []
+  ],
+  [
+   "fill:ECHO",
+   "esp:D5",
+   "blue",
+   []
+  ],
+  [
+   "hand:1",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "hand:3",
+   "esp:3V3",
+   "red",
+   []
+  ],
+  [
+   "hand:2",
+   "esp:D13",
+   "orange",
+   []
+  ],
+  [
+   "lid:V+",
+   "esp:VIN",
+   "red",
+   []
+  ],
+  [
+   "lid:GND",
+   "esp:GND.2",
+   "black",
+   []
+  ],
+  [
+   "lid:PWM",
+   "esp:D14",
+   "violet",
+   []
+  ],
+  [
+   "r_full:1",
+   "esp:RX2",
+   "gold",
+   []
+  ],
+  [
+   "r_full:2",
+   "full:A",
+   "green",
+   []
+  ],
+  [
+   "full:C",
+   "esp:GND.1",
+   "black",
+   []
+  ]
+ ]
+}
